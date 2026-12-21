@@ -57,3 +57,4 @@ jobs:
           # The branch tip. HEAD is the base branch here, so without this the
           # commit range is empty and every commit rule silently passes.
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+# Proof note (pm-hj4j): this comment line is a harmless change to a protected file.
