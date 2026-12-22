@@ -104,3 +104,4 @@ jobs:
           NUMBER: ${{ github.event.pull_request.number }}
           TITLE_FILE: ${{ runner.temp }}/pr-title.txt
           BODY_FILE: ${{ runner.temp }}/pr-body.md
+# proof pm-8p7v run b2: main changes this workflow after the Run pinned its base
