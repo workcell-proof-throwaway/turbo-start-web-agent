@@ -26,3 +26,4 @@ jobs:
       # pnpm names the failing script in its output, so a failure is still
       # identifiable from the log.
       - run: pnpm run checks
+# proof pm-8p7v run a2: main changes this workflow after the Run pinned its base
